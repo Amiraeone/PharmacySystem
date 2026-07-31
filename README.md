@@ -1,37 +1,71 @@
-# 💊 سیستم مدیریت داروخانه دهماد
+# 💊 Pharmacy Management System (Dehmad)
 
-## 🚀 نصب و اجرای سریع
+A comprehensive pharmacy management system built with React and PHP for managing medicines, prescriptions, and inventory.
 
-### پیش‌نیازها:
-- XAMPP (با PHP 8+ و MySQL)
+## 🛠️ Technologies
 
-### مراحل:
+- **Frontend:** React 18, Ant Design, Recharts, Vite
+- **Backend:** PHP 8, PDO, MySQL
+- **Server:** XAMPP (Apache + MySQL)
 
-1. **دانلود پروژه:**
-   - کل پوشه رو از گیت‌هاب دانلود کن
-   - یا: `git clone https://github.com/USERNAME/pharmacy-system.git`
+## 🚀 Installation
 
-2. **کپی در XAMPP:**
-   - کل محتویات رو در `C:\xampp\htdocs\pharmacy-system` کپی کن
+### Prerequisites
+- XAMPP installed on your system
+- Web browser (Chrome/Firefox recommended)
 
-3. **تنظیم دیتابیس:**
-   - Apache و MySQL رو در XAMPP استارت بزن
-   - به phpMyAdmin برو (http://localhost/phpmyadmin)
-   - یک دیتابیس به نام `pharmacy_db` بساز
-   - فایل `database.sql` رو import کن
+### Steps
 
-4. **بررسی تنظیمات:**
-   - فایل `api/config/database.php` رو چک کن
-   - مقادیر پیش‌فرض برای XAMPP تنظیم شده
+1. **Download & Extract**
+   - Download the project ZIP or clone the repository
+   - Extract to: `C:\xampp\htdocs\pharmacy-system`
 
-5. **اجرا:**
-   - مرورگر رو باز کن
-   - به آدرس `http://localhost/pharmacy-system` برو
+2. **Start XAMPP**
+   - Open XAMPP Control Panel
+   - Start **Apache** and **MySQL**
 
-## 🔐 اطلاعات ورود:
-- **ادمین:** username: `admin` / password: `admin123`
-- **تکنسین:** username: `tech1` / password: `tech123`
+3. **Setup Database**
+   - Open phpMyAdmin: http://localhost/phpmyadmin
+   - Create database: `pharmacy_db`
+   - Import `database.sql` file
 
-## 📝 توضیحات:
-- این نسخه، نسخه production (بیلد شده) است
-- برای مشاهده سورس کد کامل، با توسعه‌دهنده تماس بگیرید
+4. **Access Application**
+   - Open browser and visit: http://localhost/pharmacy-system
+
+## 🔐 Default Login
+
+| Role | Username | Password |
+|------|----------|----------|
+| Admin | admin | admin123 |
+| Technician | tech1 | tech123 |
+
+## ✨ Features
+
+- **Authentication** - Role-based access (Admin & Technician)
+- **Medicine Management** - Full CRUD operations
+- **Batch Tracking** - Manage medicine batches with expiry dates
+- **Shelf Inventory** - Real-time stock management with capacity tracking
+- **Prescription System** - Register and print patient prescriptions
+- **Smart Alerts** - Low stock, zero stock, and expiry warnings
+- **Dashboard** - Visual statistics and charts
+- **Responsive Design** - Works on all devices
+
+
+## ⚙️ Configuration
+
+Database settings are in `api/config/database.php`:
+- Host: `localhost`
+- Database: `pharmacy_db`
+- Username: `root`
+- Password: *(empty)*
+
+## 👨‍💻 Developer
+
+**[amiraeone]**
+Software Engineering Student
+
+---
+
+*Built with React, PHP & MySQL*
+
+##  Project Structure
