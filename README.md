@@ -58,5 +58,3 @@ Software Engineering Student
 ---
 
 *Built with React, PHP & MySQL*
-
-##  Project Structure
