@@ -1,0 +1,13 @@
+# وابستگی‌ها
+frontend/node_modules/
+vendor/
+
+# فایل‌های موقت
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+
+# کش ویرایشگر
+.vscode/
+.idea/
