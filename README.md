@@ -54,7 +54,3 @@ A comprehensive pharmacy management system built with React and PHP for managing
 
 **amiraeone**
 Software Engineering Student
-
----
-
-*Built with React, PHP & MySQL*
