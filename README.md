@@ -50,18 +50,9 @@ A comprehensive pharmacy management system built with React and PHP for managing
 - **Dashboard** - Visual statistics and charts
 - **Responsive Design** - Works on all devices
 
-
-## ⚙️ Configuration
-
-Database settings are in `api/config/database.php`:
-- Host: `localhost`
-- Database: `pharmacy_db`
-- Username: `root`
-- Password: *(empty)*
-
 ## 👨‍💻 Developer
 
-**[amiraeone]**
+**amiraeone**
 Software Engineering Student
 
 ---
